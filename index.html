@@ -23,78 +23,79 @@
         };
     </script>
 </head>
-<body class="min-h-[100dvh] w-full overflow-x-hidden bg-[#050d15] text-white font-sans antialiased selection:bg-[#00a8ff] selection:text-white flex items-center justify-center p-[4vw] sm:p-6 relative">
+<body class="min-h-[100dvh] w-full overflow-x-hidden bg-[#050d15] text-white font-sans antialiased selection:bg-[#00a8ff] selection:text-white flex items-center justify-center p-4 sm:p-6 relative">
 
     <div class="fixed inset-0 pointer-events-none overflow-hidden -z-10" aria-hidden="true">
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80vw] max-w-[32rem] aspect-square rounded-full bg-[#00a8ff]/[0.07] blur-3xl"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[85vw] max-w-[34rem] aspect-square rounded-full bg-[#00a8ff]/[0.07] blur-3xl"></div>
     </div>
 
-    <main class="w-full max-w-sm mx-auto my-auto">
-        <article class="w-full bg-gradient-to-b from-[#0a1c2e]/95 to-[#07111c]/95 backdrop-blur-xl rounded-3xl border border-[#12324d] shadow-2xl px-[6%] py-[8%]">
+    <main class="w-full max-w-[23.5rem] sm:max-w-[26rem] mx-auto my-auto">
+        <article class="w-full bg-gradient-to-b from-[#0a1c2e]/95 to-[#07111c]/95 backdrop-blur-xl rounded-[1.75rem] border border-[#12324d] shadow-[0_24px_60px_rgba(0,0,0,0.75)] px-[clamp(1.25rem,5vw,2rem)] py-[clamp(1.5rem,4vh,2.25rem)] flex flex-col justify-between">
 
             <header class="flex flex-col items-center text-center">
-                <div class="w-[32%] max-w-[7.5rem] aspect-square rounded-full p-[0.2rem] bg-[#00a8ff] shadow-[0_0_25px_rgba(0,168,255,0.4)] mb-4">
+                <div class="w-[clamp(5.75rem,24vw,7.5rem)] aspect-square rounded-full p-[3px] bg-gradient-to-tr from-[#0077ff] to-[#00d4ff] shadow-[0_0_28px_rgba(0,168,255,0.35)] mb-[clamp(0.875rem,2.5vh,1.25rem)]">
                     <img
                         id="profileAvatar"
                         src="z.jpg"
-                        alt="Profile Photo"
+                        alt="Ahmed Mahfouz"
+                        onerror="this.src='https://placehold.co/240x240/0d1926/00a8ff?text=AM'"
                         class="w-full h-full object-cover rounded-full bg-[#0d1926]"
                     >
                 </div>
 
-                <h1 id="profileName" class="text-xl sm:text-2xl font-bold tracking-tight text-white">
+                <h1 id="profileName" class="text-[clamp(1.25rem,4.5vw,1.5rem)] font-bold tracking-tight text-white leading-tight">
                     Ahmed Mahfouz
                 </h1>
-                <p id="profileTitle" class="mt-1 text-xs font-bold tracking-widest uppercase text-[#00a8ff]">
+                <p id="profileTitle" class="mt-1 text-[clamp(0.68rem,2.4vw,0.78rem)] font-bold tracking-[0.16em] uppercase text-[#00a8ff]">
                     NETWORK ENGINEER
                 </p>
             </header>
 
-            <nav aria-label="Contact Links" class="mt-6 flex flex-col gap-3">
+            <nav aria-label="Contact Links" class="mt-[clamp(1.25rem,3.5vh,1.75rem)] flex flex-col gap-[clamp(0.65rem,1.8vh,0.875rem)]">
 
-                <a id="phoneLink" href="tel:+201108511453" class="group w-full py-3 px-4 rounded-xl bg-[#131c26]/90 hover:bg-[#192533] border border-[#223244] hover:border-[#00a8ff]/50 flex items-center justify-center gap-2.5 hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200">
-                    <span class="w-5 h-5 flex items-center justify-center text-[#ef4444]">
+                <a id="phoneLink" href="tel:+201108511453" class="group w-full min-h-[clamp(2.75rem,6vh,3.1rem)] px-4 rounded-2xl bg-[#131c26]/90 hover:bg-[#192636] border border-[#223244] hover:border-[#00a8ff]/60 flex items-center justify-center gap-2.5 hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200">
+                    <span class="w-5 h-5 flex items-center justify-center text-[#ef4444] shrink-0">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                             <path fill-rule="evenodd" d="M1.5 4.5a3 3 0 013-3h1.372c.86 0 1.61.586 1.819 1.42l1.105 4.423a1.875 1.875 0 01-.694 1.955l-1.293.97c-.135.101-.164.249-.126.352a11.285 11.285 0 006.697 6.697c.103.038.25.009.352-.126l.97-1.293a1.875 1.875 0 011.955-.694l4.423 1.105c.834.209 1.42.959 1.42 1.82V19.5a3 3 0 01-3 3h-2.25C8.552 22.5 1.5 15.448 1.5 6.75V4.5z" clip-rule="evenodd"></path>
                         </svg>
                     </span>
-                    <span class="text-sm sm:text-base font-semibold text-white">+20 1108511453</span>
+                    <span class="text-[clamp(0.875rem,3.5vw,0.975rem)] font-semibold text-white">+20 1108511453</span>
                 </a>
 
-                <a id="whatsappLink" href="https://wa.me/201108511453" target="_blank" rel="noopener noreferrer" class="group w-full py-3 px-4 rounded-xl bg-[#131c26]/90 hover:bg-[#192533] border border-[#223244] hover:border-[#00a8ff]/50 flex items-center justify-center gap-2.5 hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200">
-                    <span class="w-5 h-5 flex items-center justify-center text-[#25D366]">
+                <a id="whatsappLink" href="https://wa.me/201108511453" target="_blank" rel="noopener noreferrer" class="group w-full min-h-[clamp(2.75rem,6vh,3.1rem)] px-4 rounded-2xl bg-[#131c26]/90 hover:bg-[#192636] border border-[#223244] hover:border-[#00a8ff]/60 flex items-center justify-center gap-2.5 hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200">
+                    <span class="w-5 h-5 flex items-center justify-center text-[#25D366] shrink-0">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.031-1.313-5-4.375-5.156-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406.016.578.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.281.5-.141.172-.297.375-.422.5-.141.141-.281.297-.125.578.156.281.703 1.156 1.516 1.875 1.047.922 1.922 1.219 2.203 1.359.281.141.438.109.609-.078.172-.188.719-.844.906-1.125.188-.281.375-.234.641-.141.266.094 1.672.797 1.953.938.281.141.469.219.531.328.078.125.078.703-.172 1.406z"></path>
                         </svg>
                     </span>
-                    <span class="text-sm sm:text-base font-semibold text-white">WhatsApp</span>
+                    <span class="text-[clamp(0.875rem,3.5vw,0.975rem)] font-semibold text-white">WhatsApp</span>
                 </a>
 
-                <a id="emailLink" href="mailto:ahmedmahfouz680@gmail.com" class="group w-full py-3 px-4 rounded-xl bg-[#131c26]/90 hover:bg-[#192533] border border-[#223244] hover:border-[#00a8ff]/50 flex items-center justify-center gap-2.5 hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200">
-                    <span class="w-5 h-5 flex items-center justify-center text-zinc-300">
+                <a id="emailLink" href="mailto:ahmedmahfouz680@gmail.com" class="group w-full min-h-[clamp(2.75rem,6vh,3.1rem)] px-4 rounded-2xl bg-[#131c26]/90 hover:bg-[#192636] border border-[#223244] hover:border-[#00a8ff]/60 flex items-center justify-center gap-2.5 hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200">
+                    <span class="w-5 h-5 flex items-center justify-center text-zinc-300 shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"></path>
                         </svg>
                     </span>
-                    <span class="text-sm sm:text-base font-semibold text-white">Email</span>
+                    <span class="text-[clamp(0.875rem,3.5vw,0.975rem)] font-semibold text-white">Email</span>
                 </a>
 
-                <a id="linkedinLink" href="https://www.linkedin.com/in/ahmedmahfouz680" target="_blank" rel="noopener noreferrer" class="group w-full py-3 px-4 rounded-xl bg-[#131c26]/90 hover:bg-[#192533] border border-[#223244] hover:border-[#00a8ff]/50 flex items-center justify-center gap-2.5 hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200">
-                    <span class="w-5 h-5 flex items-center justify-center text-white">
+                <a id="linkedinLink" href="https://www.linkedin.com/in/ahmedmahfouz680" target="_blank" rel="noopener noreferrer" class="group w-full min-h-[clamp(2.75rem,6vh,3.1rem)] px-4 rounded-2xl bg-[#131c26]/90 hover:bg-[#192636] border border-[#223244] hover:border-[#00a8ff]/60 flex items-center justify-center gap-2.5 hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200">
+                    <span class="w-5 h-5 flex items-center justify-center text-white shrink-0">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
                         </svg>
                     </span>
-                    <span class="text-sm sm:text-base font-semibold text-white">LinkedIn</span>
+                    <span class="text-[clamp(0.875rem,3.5vw,0.975rem)] font-semibold text-white">LinkedIn</span>
                 </a>
 
-                <a id="portfolioLink" href="https://ahmedmahfouz680.github.io/Portfolio" target="_blank" rel="noopener noreferrer" class="group w-full py-3 px-4 rounded-xl bg-[#131c26]/90 hover:bg-[#192533] border border-[#223244] hover:border-[#00a8ff]/50 flex items-center justify-center gap-2.5 hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200">
-                    <span class="w-5 h-5 flex items-center justify-center text-[#00a8ff]">
+                <a id="portfolioLink" href="https://ahmedmahfouz680.github.io/Portfolio" target="_blank" rel="noopener noreferrer" class="group w-full min-h-[clamp(2.75rem,6vh,3.1rem)] px-4 rounded-2xl bg-[#131c26]/90 hover:bg-[#192636] border border-[#223244] hover:border-[#00a8ff]/60 flex items-center justify-center gap-2.5 hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200">
+                    <span class="w-5 h-5 flex items-center justify-center text-[#00a8ff] shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"></path>
                         </svg>
                     </span>
-                    <span class="text-sm sm:text-base font-semibold text-white">Portfolio</span>
+                    <span class="text-[clamp(0.875rem,3.5vw,0.975rem)] font-semibold text-white">Portfolio</span>
                 </a>
 
             </nav>
